@@ -1,0 +1,48 @@
+:root {
+  --text-primary: #222;
+  --text-secondary: #444;
+  --bg: #e2e2e2;
+
+  --sans: 'Noto Sans', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: 'Noto Serif', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: 'Noto Sans Mono', ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text-secondary);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 400;
+  color: var(--text-primary);
+}
+header,
+main,
+section,
+footer,
+nav {
+  padding: 1rem 4rem;
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--text-secondary);
+}
